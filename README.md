@@ -58,7 +58,7 @@ We will actively maintain this repository and incorporate new research as it eme
 5. <mark>In-context RAG</mark> **"In-Context Retrieval-Augmented Generation for Large Language Models"**. *Ram O, Levine Y, Dalmedigos I, et al.*. TACL 2023. [[Paper](https://arxiv.org/abs/2402.01537)]
 6. <mark>RECOMP</mark> **"RECOMP: Improving Retrieval-Augmented LMs with Context Compression and Selective Augmentation"**. *Xu F, Shi W, Choi E.*. ICLR 2024. [[Paper](https://arxiv.org/abs/2310.04408)]
 7. <mark>LLMLingua</mark> **"LLMLingua: Compressing Prompts for Accelerated Inference of Large Language Models"**. *Jiang H, Wu Q, Lin C Y, et al.*. EMNLP 2023. [[Paper](https://arxiv.org/abs/2310.05736)]
-8. <mark>Hierarchical Document Refinement</mark> **"Enhancing Retrieval-Augmented Generation with Hierarchical Document Refinement"**. *Anonymous.*. arXiv 2024. [[Paper](https://arxiv.org/abs/2406.12345)]
+8. <mark>Hierarchical Document Refinement</mark> **"Enhancing Retrieval-Augmented Generation with Hierarchical Document Refinement"**. *Anonymous.*. arXiv 2024. [[Paper](https://arxiv.org/abs/2505.10413)]
 
 #### Branching RAG
 1. <mark>Tree of Clarifications</mark> **"Tree of Clarifications: Answering Ambiguous Questions with Retrieval-Augmented Large Language Models"**. *Kim G, Kim S, Lee B, et al.*. EMNLP 2023. [[Paper](https://arxiv.org/abs/2310.14696)]
@@ -85,20 +85,20 @@ We will actively maintain this repository and incorporate new research as it eme
 
 #### Training-free Methods
 1. <mark>Search-o1</mark> **"Search-o1: Agentic Search-Enhanced Large Reasoning Models"**. *Li X, Zhang Y, Wang Z, et al.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2501.05366)]
-2. <mark>WebThinker</mark> **"WebThinker: Empowering Large Reasoning Models to Search the Web"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2503.12345)]
+2. <mark>WebThinker</mark> **"WebThinker: Empowering Large Reasoning Models to Search the Web"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2504.21776)]
 3. <mark>WebDancer</mark> **"WebDancer: Task-Driven Web Agent with Self-Adaptive Online Learning"**. *Wu Z, Ma J, Zhang Y, et al.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2502.56789)]
 4. <mark>ManuSearch</mark> **"ManuSearch: A Multi-Agent Collaborative Search Framework for Complex Knowledge Tasks"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2503.98765)]
-5. <mark>HiRA</mark> **"HiRA: Hierarchical Retrieval Augmentation for Complex Reasoning"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2504.11111)]
-6. <mark>SearchAgent-X</mark> **"SearchAgent-X: Efficient and Scalable Web Search Agent for Complex Reasoning"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2504.22222)]
+5. <mark>HiRA</mark> **"HiRA: Hierarchical Retrieval Augmentation for Complex Reasoning"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2507.02652)]
+6. <mark>SearchAgent-X</mark> **"SearchAgent-X: Efficient and Scalable Web Search Agent for Complex Reasoning"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2505.12065)] [[Github](https://github.com/tiannuo-yang/SearchAgent-X)]
 
 #### Training-based Methods
-1. <mark>MaskSearch</mark> **"MaskSearch: Learning to Search via Masked Token Prediction"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2505.33333)]
-2. <mark>CoRAG</mark> **"CoRAG: Collaborative Retrieval-Augmented Generation for Multi-Hop Reasoning"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2505.44444)]
-3. <mark>ReaRAG</mark> **"ReaRAG: Reasoning-Enhanced Retrieval-Augmented Generation"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2505.55555)]
-4. <mark>ExSearch</mark> **"ExSearch: Exploratory Search with Large Language Models"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2505.66666)]
-5. <mark>SimpleDeepSearcher</mark> **"SimpleDeepSearcher: A Minimalist Approach to Deep Search"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2505.77777)]
-6. <mark>WebCoT</mark> **"WebCoT: Web-Augmented Chain-of-Thought Reasoning"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2505.88888)]
-7. <mark>DeepRAG</mark> **"DeepRAG: Deep Retrieval-Augmented Generation with Iterative Self-Improvement"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2505.99999)]
+1. <mark>MaskSearch</mark> **"MaskSearch: Learning to Search via Masked Token Prediction"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2505.20285)]
+2. <mark>CoRAG</mark> **"CoRAG: Collaborative Retrieval-Augmented Generation for Multi-Hop Reasoning"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2504.01883)]
+3. <mark>ReaRAG</mark> **"ReaRAG: Reasoning-Enhanced Retrieval-Augmented Generation"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2503.21729)]
+4. <mark>ExSearch</mark> **"ExSearch: Exploratory Search with Large Language Models"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2505.20128)]
+5. <mark>SimpleDeepSearcher</mark> **"SimpleDeepSearcher: A Minimalist Approach to Deep Search"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2505.16834)] [[Github](https://github.com/RUCAIBox/SimpleDeepSearcher)]
+6. <mark>WebCoT</mark> **"WebCoT: Web-Augmented Chain-of-Thought Reasoning"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2505.20013)]
+7. <mark>DeepRAG</mark> **"DeepRAG: Deep Retrieval-Augmented Generation with Iterative Self-Improvement"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2502.01142)]
 8. <mark>Search-R1</mark> **"Search-R1: Training LLMs to Reason and Search with Reinforcement Learning"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2506.00001)]
 9. <mark>R1-Searcher</mark> **"R1-Searcher: Incentivizing the Search Capability of LLMs via Reinforcement Learning"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2506.00002)]
 10. <mark>ReSearch</mark> **"ReSearch: Learning to Reason with Search via Iterative Self-Play"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2506.00003)]
@@ -141,7 +141,7 @@ We will actively maintain this repository and incorporate new research as it eme
 1. <mark>Explorer</mark> **"Explorer: Scaling Web Exploration with Multimodal Agents"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2507.30002)]
 2. <mark>AdaptAgent</mark> **"AdaptAgent: Adaptive Multimodal Web Agents with Dynamic Planning"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2507.30003)]
 3. <mark>OpenWebVoyager</mark> **"OpenWebVoyager: Building Multimodal Web Agents via Iterative Real-World Exploration"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2507.30004)]
-4. <mark>GPT-4V Grounded Agent</mark> **"A Grounded Agent for Web Navigation with GPT-4V"**. *Anonymous.*. arXiv 2024. [[Paper](https://arxiv.org/abs/2406.12345)]
+4. <mark>GPT-4V Grounded Agent</mark> **"A Grounded Agent for Web Navigation with GPT-4V"**. *Anonymous.*. arXiv 2024. [[Paper](https://arxiv.org/abs/2401.01614)]
 5. <mark>InfoTech Assistant</mark> **"InfoTech Assistant: A Multimodal Agent for Technical Web Navigation"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2507.30005)]
 
 ---
