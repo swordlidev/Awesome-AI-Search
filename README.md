@@ -86,8 +86,8 @@ We will actively maintain this repository and incorporate new research as it eme
 #### Training-free Methods
 1. <mark>Search-o1</mark> **"Search-o1: Agentic Search-Enhanced Large Reasoning Models"**. *Li X, Zhang Y, Wang Z, et al.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2501.05366)]
 2. <mark>WebThinker</mark> **"WebThinker: Empowering Large Reasoning Models to Search the Web"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2504.21776)]
-3. <mark>WebDancer</mark> **"WebDancer: Task-Driven Web Agent with Self-Adaptive Online Learning"**. *Wu Z, Ma J, Zhang Y, et al.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2502.56789)]
-4. <mark>ManuSearch</mark> **"ManuSearch: A Multi-Agent Collaborative Search Framework for Complex Knowledge Tasks"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2503.98765)]
+3. <mark>WebDancer</mark> **"WebDancer: Task-Driven Web Agent with Self-Adaptive Online Learning"**. *Wu Z, Ma J, Zhang Y, et al.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2505.22648)]
+4. <mark>ManuSearch</mark> **"ManuSearch: A Multi-Agent Collaborative Search Framework for Complex Knowledge Tasks"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2505.18105)]
 5. <mark>HiRA</mark> **"HiRA: Hierarchical Retrieval Augmentation for Complex Reasoning"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2507.02652)]
 6. <mark>SearchAgent-X</mark> **"SearchAgent-X: Efficient and Scalable Web Search Agent for Complex Reasoning"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2505.12065)] [[Github](https://github.com/tiannuo-yang/SearchAgent-X)]
 
@@ -99,16 +99,16 @@ We will actively maintain this repository and incorporate new research as it eme
 5. <mark>SimpleDeepSearcher</mark> **"SimpleDeepSearcher: A Minimalist Approach to Deep Search"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2505.16834)] [[Github](https://github.com/RUCAIBox/SimpleDeepSearcher)]
 6. <mark>WebCoT</mark> **"WebCoT: Web-Augmented Chain-of-Thought Reasoning"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2505.20013)]
 7. <mark>DeepRAG</mark> **"DeepRAG: Deep Retrieval-Augmented Generation with Iterative Self-Improvement"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2502.01142)]
-8. <mark>Search-R1</mark> **"Search-R1: Training LLMs to Reason and Search with Reinforcement Learning"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2506.00001)]
-9. <mark>R1-Searcher</mark> **"R1-Searcher: Incentivizing the Search Capability of LLMs via Reinforcement Learning"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2506.00002)]
-10. <mark>ReSearch</mark> **"ReSearch: Learning to Reason with Search via Iterative Self-Play"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2506.00003)]
-11. <mark>WebSailor</mark> **"WebSailor: Navigating the Web with Large Language Models"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2506.00004)]
+8. <mark>Search-R1</mark> **"Search-R1: Training LLMs to Reason and Search with Reinforcement Learning"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2503.09516)]
+9. <mark>R1-Searcher</mark> **"R1-Searcher: Incentivizing the Search Capability of LLMs via Reinforcement Learning"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2503.05592)]
+10. <mark>ReSearch</mark> **"ReSearch: Learning to Reason with Search via Iterative Self-Play"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2503.19470)]
+11. <mark>WebSailor</mark> **"WebSailor: Navigating the Web with Large Language Models"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2507.02592)]
 12. <mark>DeepResearcher</mark> **"DeepResearcher: Scaling Deep Search with Long-Context LLMs"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2506.00005)]
 13. <mark>Ô-searcher</mark> **"Ô-Searcher: Optimizing Search-Augmented Reasoning with Outcome Supervision"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2506.00006)]
-14. <mark>StepSearch</mark> **"StepSearch: Step-by-Step Search for Complex Reasoning"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2506.00007)]
-15. <mark>ZeroSearch</mark> **"ZeroSearch: Zero-Shot Search-Augmented Reasoning"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2506.00008)]
+14. <mark>StepSearch</mark> **"StepSearch: Step-by-Step Search for Complex Reasoning"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2505.15107)]
+15. <mark>ZeroSearch</mark> **"ZeroSearch: Zero-Shot Search-Augmented Reasoning"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2505.04588)]
 16. <mark>SEM</mark> **"SEM: Search-Enhanced Memory for Large Language Models"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2506.00009)]
-17. <mark>β-GRPO</mark> **"β-GRPO: Balancing Exploration and Exploitation in Search-Augmented RL"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2506.00010)]
+17. <mark>β-GRPO</mark> **"β-GRPO: Balancing Exploration and Exploitation in Search-Augmented RL"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2505.17281)]
 18. <mark>s3</mark> **"S3: Simple, Scalable Search-Augmented Reasoning"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2506.00011)]
 
 ---
@@ -116,17 +116,17 @@ We will actively maintain this repository and incorporate new research as it eme
 ## Web Browsing Agents
 
 ### Prompting-focused Web Agents
-1. <mark>WebAgent-R1</mark> **"WebAgent-R1: Empowering Web Agents with Reinforcement Learning"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2506.10001)]
+1. <mark>WebAgent-R1</mark> **"WebAgent-R1: Empowering Web Agents with Reinforcement Learning"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2505.16421)]
 2. <mark>AutoWebGLM</mark> **"AutoWebGLM: A Large Language Model-based Web Navigating Agent"**. *Lai H, Liu X, Wong I, et al.*. KDD 2024. [[Paper](https://arxiv.org/abs/2404.03648)]
-3. <mark>LiteWebAgent</mark> **"LiteWebAgent: A Lightweight Web Agent with Structured Reasoning"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2506.10002)]
-4. <mark>AgentOccam</mark> **"AgentOccam: A Simple Yet Powerful Baseline for Web Agents"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2506.10003)]
+3. <mark>LiteWebAgent</mark> **"LiteWebAgent: A Lightweight Web Agent with Structured Reasoning"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2503.02950)]
+4. <mark>AgentOccam</mark> **"AgentOccam: A Simple Yet Powerful Baseline for Web Agents"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2410.13825)]
 5. <mark>Pangu DeepDiver</mark> **"Pangu DeepDiver: Deep Web Exploration with Large Language Models"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2506.10004)]
 6. <mark>WebVoyager</mark> **"WebVoyager: Building an End-to-End Web Agent with Large Multimodal Models"**. *He H, Yao W, Ma K, et al.*. ACL 2024. [[Paper](https://arxiv.org/abs/2401.13919)]
 
 ### Specialized-training Web Agents
 1. <mark>Falcon-UI</mark> **"Falcon-UI: Understanding Graphical User Interfaces through Large Language Models"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2506.20001)]
 2. <mark>CAAP</mark> **"CAAP: Context-Aware Action Prediction for Web Agents"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2506.20002)]
-3. <mark>ShowUI</mark> **"ShowUI: Instruction-Following Agents for Screen Understanding"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2506.20003)]
+3. <mark>ShowUI</mark> **"ShowUI: Instruction-Following Agents for Screen Understanding"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2411.17465)]
 4. <mark>PhishAgent</mark> **"PhishAgent: Detecting Phishing Websites with LLM-based Agents"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2506.20004)]
 
 ---
@@ -140,7 +140,7 @@ We will actively maintain this repository and incorporate new research as it eme
 ### Multimodal Web Agents
 1. <mark>Explorer</mark> **"Explorer: Scaling Web Exploration with Multimodal Agents"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2507.30002)]
 2. <mark>AdaptAgent</mark> **"AdaptAgent: Adaptive Multimodal Web Agents with Dynamic Planning"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2507.30003)]
-3. <mark>OpenWebVoyager</mark> **"OpenWebVoyager: Building Multimodal Web Agents via Iterative Real-World Exploration"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2507.30004)]
+3. <mark>OpenWebVoyager</mark> **"OpenWebVoyager: Building Multimodal Web Agents via Iterative Real-World Exploration"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2410.19609)]
 4. <mark>GPT-4V Grounded Agent</mark> **"A Grounded Agent for Web Navigation with GPT-4V"**. *Anonymous.*. arXiv 2024. [[Paper](https://arxiv.org/abs/2401.01614)]
 5. <mark>InfoTech Assistant</mark> **"InfoTech Assistant: A Multimodal Agent for Technical Web Navigation"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2507.30005)]
 
@@ -159,7 +159,7 @@ We will actively maintain this repository and incorporate new research as it eme
 8. <mark>KILT</mark> **"KILT: a Benchmark for Knowledge Intensive Language Tasks"**. *Petroni F, Piktus A, Fan A, et al.*. NAACL 2021. [[Paper](https://arxiv.org/abs/2009.02252)]
 9. <mark>GAIA</mark> **"GAIA: a Benchmark for General AI Assistants"**. *Mialon G, Fourrier C, Swift C, et al.*. ICLR 2024. [[Paper](https://arxiv.org/abs/2311.12983)]
 10. <mark>TREC Health</mark> **"TREC Health Misinformation Track"**. *Clarke C L A, Maistro M, Smucker M D, et al.*. TREC 2021. [[Paper](https://trec-health-misinfo.github.io/)]
-11. <mark>BrowseComp</mark> **"BrowseComp: A Benchmark for Browsing-based Complex Question Answering"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2507.40001)]
+11. <mark>BrowseComp</mark> **"BrowseComp: A Benchmark for Browsing-based Complex Question Answering"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2504.12516)]
 12. <mark>BrowseComp-ZH</mark> **"BrowseComp-ZH: A Chinese Benchmark for Browsing-based Complex QA"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2507.40002)]
 13. <mark>Mind2Web 2</mark> **"Mind2Web 2: Towards Generalist Web Agents"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2507.40003)]
 
@@ -167,7 +167,7 @@ We will actively maintain this repository and incorporate new research as it eme
 1. <mark>Mind2Web</mark> **"Mind2Web: Towards a Generalist Agent for the Web"**. *Deng X, Gu Y, Zheng B, et al.*. NeurIPS 2023. [[Paper](https://arxiv.org/abs/2306.06070)]
 2. <mark>WebArena</mark> **"WebArena: A Realistic Web Environment for Building Autonomous Agents"**. *Zhou S, Xu F, Zhu H, et al.*. ICLR 2024. [[Paper](https://arxiv.org/abs/2307.13854)]
 3. <mark>WebChoreArena</mark> **"WebChoreArena: Evaluating Web Agents on Daily Chores"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2507.50001)]
-4. <mark>WebCanvas</mark> **"WebCanvas: Benchmarking Web Agents for Online Task Completion"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2507.50002)]
+4. <mark>WebCanvas</mark> **"WebCanvas: Benchmarking Web Agents for Online Task Completion"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2406.12373)]
 5. <mark>TurkingBench</mark> **"TurkingBench: A Benchmark for Web Agents on Crowdsourcing Platforms"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2507.50003)]
 6. <mark>BearCubs</mark> **"BearCubs: A Benchmark for Evaluating Web Agents on Complex Tasks"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2507.50004)]
 7. <mark>REAL</mark> **"REAL: A Representative Benchmark for Web Agent Evaluation"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2507.50005)]
