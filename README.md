@@ -256,6 +256,7 @@ We will actively maintain this repository and incorporate new research as it eme
 1. <mark>MediSearch</mark> **MediSearch**. 2025. [[Website](https://medisearch.io/)]
 2. <mark>Devv.ai</mark> **Devv.ai**. 2025. [[Website](https://devv.ai/)]
 3. <mark>Consensus</mark> **Consensus**. 2025. [[Website](https://consensus.app/)]
+4. <mark>ScholarCopilot</mark> **TIGER-Lab**. 2025. [[GitHub](https://github.com/TIGER-AI-Lab/ScholarCopilot)]
 
 ### Integrated Assistants
 1. <mark>WallesAI</mark> **WallesAI**. 2025. [[Website](https://walles.ai/)]
