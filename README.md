@@ -223,6 +223,7 @@ We will actively maintain this repository and incorporate new research as it eme
 11. <mark>DeepShop</mark> **"DeepShop: A Benchmark for Shopping Web Agents"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2507.50006)]
 12. <mark>SafeArena</mark> **"SafeArena: Evaluating the Safety of Web Agents"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2503.04957)]
 13. <mark>WASP</mark> **"WASP: Web Agent Safety and Privacy Benchmark"**. *Anonymous.*. arXiv 2025. [[Paper](https://arxiv.org/abs/2507.50009)]
+14. <mark>ClawBench</mark> **"ClawBench: Can AI Agents Complete Everyday Online Tasks?"**. *Zhang Y, Wang Y, Zhu Y, et al.*. arXiv 2026. [[Paper](https://arxiv.org/abs/2604.08523)] [[Code](https://github.com/TIGER-AI-Lab/ClawBench)]
 
 1. <mark>OS-Harm</mark> **"OS-Harm: A Safety Evaluation Benchmark for Computer-Using Agents"**. *Kuntz T, Duzan A, Zhao H, et al.*. NeurIPS 2025. [[Paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/4009bff0cd87ba2203c8e3a2f082aaec-Abstract-Datasets_and_Benchmarks_Track.html)]
 2. <mark>AgentAuditor</mark> **"AgentAuditor: Human-Level Safety and Security Evaluation for Agents"**. *Luo H, Dai S, Ni C, et al.*. NeurIPS 2025. [[Paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/3dc85735f6e2fcf093e67b134fa00d21-Abstract-Conference.html)]
