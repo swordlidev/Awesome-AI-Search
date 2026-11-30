@@ -208,6 +208,7 @@ We will actively maintain this repository and incorporate new research as it eme
 19. <mark>BRIGHT</mark> **"BRIGHT: A Realistic and Challenging Benchmark for Reasoning-Intensive Retrieval"**. *Su H, Yen H, Xia M, et al.*. ICLR 2025. [[Paper](https://proceedings.iclr.cc/paper_files/paper/2025/hash/7a0f8055c838df8e62329a76c7c6403d-Abstract-Conference.html)]
 20. <mark>LiveRAG Challenge</mark> **"LiveRAG Challenge: Dynamic RAG Evaluation at SIGIR 2025"**. *Carmel D, Filice S, Horowitz G, et al.*. SIGIR 2025. [[Paper](https://dl.acm.org/doi/abs/10.1145/3726302.3733591)]
 21. <mark>Ragnarök</mark> **"Ragnarök: A Reusable Framework and Baselines for TREC 2024 RAG Track"**. *Pradeep R, Thakur N, Sharifymoghaddam S.*. ECIR 2025. [[Paper](https://link.springer.com/chapter/10.1007/978-3-031-88708-6_9)]
+22. <mark>OverSearchQA</mark> **"Over-Searching in Search-Augmented Large Language Models"**. *Xie R, Gopinath D, Qiu D, et al.*. EACL 2026. [[Paper](https://aclanthology.org/2026.eacl-long.361/)]
 
 ### Web Agent Bench
 1. <mark>Mind2Web</mark> **"Mind2Web: Towards a Generalist Agent for the Web"**. *Deng X, Gu Y, Zheng B, et al.*. NeurIPS 2023. [[Paper](https://arxiv.org/abs/2306.06070)]
